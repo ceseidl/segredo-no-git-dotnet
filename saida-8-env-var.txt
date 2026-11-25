@@ -1,0 +1,4 @@
+$ dotnet run  (no variable set)
+no key found
+$env:PAYMENT_API_KEY set, then: dotnet run
+key loaded, length 29

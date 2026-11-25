@@ -1,0 +1,9 @@
+$ git log --oneline
+cf794ff add payment settings
+b9af49a first commit
+
+$ git show HEAD:appsettings.json
+{
+  "PaymentApiKey": "sk_test_FAKE_0123456789abcdef"
+}
+

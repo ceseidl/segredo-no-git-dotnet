@@ -1,0 +1,18 @@
+$ git rm -q appsettings.json
+
+$ git commit -q -m remove key
+
+$ git log --oneline
+bb973f2 remove key
+cf794ff add payment settings
+b9af49a first commit
+
+$ git log --all -S sk_test_FAKE_0123456789abcdef --oneline
+bb973f2 remove key
+cf794ff add payment settings
+
+$ git show HEAD~1:appsettings.json
+{
+  "PaymentApiKey": "sk_test_FAKE_0123456789abcdef"
+}
+

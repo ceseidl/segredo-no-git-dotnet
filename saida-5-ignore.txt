@@ -1,0 +1,7 @@
+$ git status --short
+A  .gitignore
+A  appsettings.example.json
+
+$ git check-ignore -v appsettings.json
+.gitignore:1:appsettings.json	appsettings.json
+

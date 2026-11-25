@@ -1,0 +1,11 @@
+$ git filter-branch --force --index-filter git rm --cached --ignore-unmatch -q appsettings.json --prune-empty -- --all
+
+Rewrite b9af49a6cfc6966de3c984a4d9125601224564fe (1/3) (0 seconds passed, remaining 0 predicted)    
+Rewrite cf794ff26a31a21260aa54633de4bd3f71f7ade0 (2/3) (4 seconds passed, remaining 2 predicted)    
+Rewrite bb973f23478968e8e932e9ef3f8b34a6484fc86d (3/3) (8 seconds passed, remaining 0 predicted)    
+Ref 'refs/heads/main' was rewritten
+Ref 'refs/remotes/origin/main' was rewritten
+
+$ git log --oneline
+b9af49a first commit
+

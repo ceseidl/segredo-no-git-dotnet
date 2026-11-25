@@ -1,0 +1,9 @@
+$ git for-each-ref refs/original/
+bb973f23478968e8e932e9ef3f8b34a6484fc86d commit	refs/original/refs/heads/main
+bb973f23478968e8e932e9ef3f8b34a6484fc86d commit	refs/original/refs/remotes/origin/main
+
+$ git log --all -S sk_test_FAKE_0123456789abcdef --oneline
+
+$ git rev-list --all --count
+1
+

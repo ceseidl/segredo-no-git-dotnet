@@ -1,0 +1,15 @@
+$ git push --force -q origin main
+
+$ git clone -q origin.git fresh-clone
+
+$ git log --oneline
+b9af49a first commit
+
+$ git log --all -S sk_test_FAKE_0123456789abcdef --oneline
+
+$ git fetch -q
+
+$ git log --all -S sk_test_FAKE_0123456789abcdef --oneline
+bb973f2 remove key
+cf794ff add payment settings
+
